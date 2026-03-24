@@ -5,6 +5,9 @@ const links = [
   { href: '#commands', label: 'Commands' },
   { href: '#skills', label: 'Skills' },
   { href: '#agents', label: 'Agents' },
+  { href: '#tasks', label: 'Tasks' },
+  { href: '#plan-mode', label: 'Plan Mode' },
+  { href: '#worktrees', label: 'Worktrees' },
   { href: '#models', label: 'Models' },
   { href: '#memory', label: 'Memory' },
   { href: '#claudemd', label: 'CLAUDE.md' },
@@ -13,8 +16,10 @@ const links = [
   { href: '#cli', label: 'CLI' },
   { href: '#ide', label: 'IDE' },
   { href: '#config', label: 'Config' },
+  { href: '#environment', label: 'Environment' },
   { href: '#permissions', label: 'Permissions' },
   { href: '#shortcuts', label: 'Shortcuts' },
+  { href: '#workflows', label: 'Workflows' },
   { href: '#tips', label: 'Tips' },
 ]
 
@@ -27,7 +32,7 @@ export function Navbar({ theme, toggleTheme }) {
         <a href="#" className="logo">
           Claude <span>Code</span>
         </a>
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)}>
+        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu" aria-expanded={menuOpen}>
           {menuOpen ? '\u2715' : '\u2630'}
         </button>
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>

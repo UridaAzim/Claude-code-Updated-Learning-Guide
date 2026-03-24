@@ -8,6 +8,7 @@ export function BackToTop() {
       className={`back-to-top ${show ? 'show' : ''}`}
       onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       title="Back to top"
+      aria-label="Back to top"
     >
       {'\u2191'}
     </button>

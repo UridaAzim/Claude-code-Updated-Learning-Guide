@@ -14,11 +14,11 @@ export function Hero() {
       </div>
       <div className="stats-bar">
         <div className="stat-item">
-          <span className="stat-number">11</span>
+          <span className="stat-number">30</span>
           <span className="stat-label">Tools</span>
         </div>
         <div className="stat-item">
-          <span className="stat-number">17</span>
+          <span className="stat-number">20</span>
           <span className="stat-label">Commands</span>
         </div>
         <div className="stat-item">
@@ -30,7 +30,7 @@ export function Hero() {
           <span className="stat-label">Agents</span>
         </div>
         <div className="stat-item">
-          <span className="stat-number">15+</span>
+          <span className="stat-number">20+</span>
           <span className="stat-label">Sections</span>
         </div>
       </div>

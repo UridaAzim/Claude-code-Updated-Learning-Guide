@@ -1,6 +1,4 @@
-import { getSearchableItems } from './searchUtils'
-
-const allSearchItems = getSearchableItems()
+import { allSearchItems } from './searchUtils'
 
 export function SearchBar({ query, setQuery }) {
   const count = query.trim()
@@ -16,6 +14,7 @@ export function SearchBar({ query, setQuery }) {
         <input
           className="search-input"
           type="text"
+          aria-label="Search tools, commands, skills, agents, tips"
           placeholder="Search tools, commands, skills, agents, tips..."
           value={query}
           onChange={e => setQuery(e.target.value)}

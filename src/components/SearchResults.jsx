@@ -1,6 +1,4 @@
-import { getSearchableItems } from './searchUtils'
-
-const allSearchItems = getSearchableItems()
+import { allSearchItems } from './searchUtils'
 
 export function SearchResults({ query }) {
   const results = allSearchItems.filter(item =>
@@ -28,8 +26,8 @@ export function SearchResults({ query }) {
         <div key={section} style={{ marginBottom: '2rem' }}>
           <h3 className="subsection-title">{section} ({items.length})</h3>
           <div className="skills-list">
-            {items.map((item, i) => (
-              <div className="skill-card" key={i}>
+            {items.map((item) => (
+              <div className="skill-card" key={`${section}-${item.name}`}>
                 <div className="skill-header">
                   {item.display.icon && <span style={{ fontSize: '1.3rem' }}>{item.display.icon}</span>}
                   <span className="skill-desc">{item.display.title}</span>

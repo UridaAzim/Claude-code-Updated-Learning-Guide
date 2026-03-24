@@ -1,7 +1,10 @@
 import {
   tools, slashCommands, skills, agentTypes, memoryTypes,
   cliFlags, keyboardShortcuts, tips, models,
+  taskManagementInfo, planModeInfo, worktreesInfo, workflows, envVars,
 } from '../data'
+
+export const allSearchItems = getSearchableItems()
 
 export function getSearchableItems() {
   const items = []
@@ -49,6 +52,36 @@ export function getSearchableItems() {
   tips.forEach(t => items.push({
     section: 'Tips', name: t.title, text: `${t.title} ${t.tip}`,
     display: { title: t.title, desc: t.tip },
+  }))
+
+  taskManagementInfo.tools.forEach(t => items.push({
+    section: 'Tasks', name: t.name, text: `${t.name} ${t.description} task tracking`,
+    display: { title: t.name, desc: t.description },
+  }))
+
+  planModeInfo.phases.forEach(p => items.push({
+    section: 'Plan Mode', name: p.phase, text: `${p.phase} ${p.description} plan mode planning`,
+    display: { title: p.phase, desc: p.description },
+  }))
+
+  planModeInfo.tools.forEach(t => items.push({
+    section: 'Plan Mode', name: t.name, text: `${t.name} ${t.description} plan mode`,
+    display: { title: t.name, desc: t.description },
+  }))
+
+  worktreesInfo.tools.forEach(t => items.push({
+    section: 'Worktrees', name: t.name, text: `${t.name} ${t.description} git worktree isolation`,
+    display: { title: t.name, desc: t.description },
+  }))
+
+  workflows.forEach(w => items.push({
+    section: 'Workflows', name: w.name, text: `${w.name} ${w.description} ${w.steps.map(s => s.step).join(' ')}`,
+    display: { title: w.name, desc: w.description, icon: w.icon },
+  }))
+
+  envVars.forEach(v => items.push({
+    section: 'Environment', name: v.name, text: `${v.name} ${v.description} ${v.category} environment variable`,
+    display: { title: v.name, desc: v.description },
   }))
 
   return items

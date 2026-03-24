@@ -7,6 +7,8 @@ import {
   ModelsSection, MemorySection, ClaudeMdSection, McpSection,
   HooksSection, CliSection, IdeSection, ConfigSection,
   PermissionsSection, ShortcutsSection, TipsSection,
+  TaskManagementSection, PlanModeSection, WorktreesSection,
+  WorkflowsSection, EnvironmentSection,
   BackToTop, Footer,
 } from './components'
 
@@ -31,6 +33,9 @@ function App() {
           <CommandsSection />
           <SkillsSection />
           <AgentsSection />
+          <TaskManagementSection />
+          <PlanModeSection />
+          <WorktreesSection />
           <ModelsSection />
           <MemorySection />
           <ClaudeMdSection />
@@ -39,8 +44,10 @@ function App() {
           <CliSection />
           <IdeSection />
           <ConfigSection />
+          <EnvironmentSection />
           <PermissionsSection />
           <ShortcutsSection />
+          <WorkflowsSection />
           <TipsSection />
           <Footer />
         </>

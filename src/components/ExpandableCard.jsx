@@ -17,7 +17,7 @@ export function ExpandableCard({ icon, name, description, details, example }) {
         <div className="card-details">
           {details && (
             <ul>
-              {details.map((d, i) => <li key={i}>{d}</li>)}
+              {details.map((d) => <li key={d}>{d}</li>)}
             </ul>
           )}
           {example && (
