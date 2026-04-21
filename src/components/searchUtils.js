@@ -2,6 +2,7 @@ import {
   tools, slashCommands, skills, agentTypes, memoryTypes,
   cliFlags, keyboardShortcuts, tips, models,
   taskManagementInfo, planModeInfo, worktreesInfo, workflows, envVars,
+  whatsNew,
 } from '../data'
 
 export const allSearchItems = getSearchableItems()
@@ -82,6 +83,11 @@ export function getSearchableItems() {
   envVars.forEach(v => items.push({
     section: 'Environment', name: v.name, text: `${v.name} ${v.description} ${v.category} environment variable`,
     display: { title: v.name, desc: v.description },
+  }))
+
+  whatsNew.forEach(w => items.push({
+    section: "What's New", name: w.title, text: `${w.title} ${w.category} ${w.date} ${w.highlights.join(' ')}`,
+    display: { title: w.title, desc: `${w.date} — ${w.highlights[0]}` },
   }))
 
   return items

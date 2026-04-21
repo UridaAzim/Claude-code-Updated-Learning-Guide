@@ -8,8 +8,8 @@ import {
   HooksSection, CliSection, IdeSection, ConfigSection,
   PermissionsSection, ShortcutsSection, TipsSection,
   TaskManagementSection, PlanModeSection, WorktreesSection,
-  WorkflowsSection, EnvironmentSection,
-  BackToTop, Footer,
+  WorkflowsSection, EnvironmentSection, WhatsNewSection,
+  AnimatedBackground, BackToTop, Footer,
 } from './components'
 
 function App() {
@@ -20,6 +20,7 @@ function App() {
 
   return (
     <div ref={containerRef}>
+      <AnimatedBackground />
       <Navbar theme={theme} toggleTheme={toggle} />
       <SearchBar query={searchQuery} setQuery={setSearchQuery} />
 
@@ -28,6 +29,7 @@ function App() {
       ) : (
         <>
           <Hero />
+          <WhatsNewSection />
           <GettingStarted />
           <ToolsSection />
           <CommandsSection />
